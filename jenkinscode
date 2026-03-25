@@ -15,7 +15,7 @@ pipeline {
                    keepAll:false,
                    reportDir:'.',
                    reportFiles:'first.html',
-                   reportName:"Name hai ye"
+                   reportName:"Report"
                ])
                }
             }
