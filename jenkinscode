@@ -1,0 +1,22 @@
+pipeline{
+agent any
+stages{
+stage("Checkout"){
+steps{
+git ""
+}
+}
+stage("Publish"){
+steps{
+publishHTML([
+allowMissing:true,
+alwaysLinkToLastBuildflase,
+keepAll:flase,
+reportDir:".",
+reportFiles:"index.html",
+reportName:"Final Jenkins"
+])
+}
+}
+}
+}
